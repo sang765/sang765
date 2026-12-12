@@ -1,9 +1,9 @@
 {
- "key": "6154b71b",
+ "key": "e25f33fd",
  "stars": 62,
  "contributions": 1001,
  "repos": 42,
- "followers": 27,
+ "followers": 28,
  "languages": [
   [
    "Smali",
@@ -138,13 +138,17 @@
    {
     "c": 0,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 25
  },
  "pins": [

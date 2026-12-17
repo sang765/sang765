@@ -1,9 +1,9 @@
 {
- "key": "583a0a84",
- "stars": 63,
- "contributions": 1017,
- "repos": 43,
- "followers": 29,
+ "key": "62aea2a3",
+ "stars": 64,
+ "contributions": 1021,
+ "repos": 44,
+ "followers": 30,
  "languages": [
   [
    "Smali",
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 7,
     "day": 17,
     "today": true
    },
@@ -275,6 +275,15 @@
    ]
   },
   {
+   "name": "levibatone",
+   "url": "https://github.com/sang765/levibatone",
+   "text": "[W.I.P] Baritone-style pathfinding bot for Minecraft Bedrock as a LeviLauncher native mod",
+   "fork": false,
+   "stars": 3,
+   "language": "C++",
+   "topics": []
+  },
+  {
    "name": "AT",
    "url": "https://github.com/sang765/AT",
    "text": "Wake up... This time for move on",
@@ -308,15 +317,6 @@
     "papermc",
     "python"
    ]
-  },
-  {
-   "name": "levibatone",
-   "url": "https://github.com/sang765/levibatone",
-   "text": "[W.I.P] Baritone-style pathfinding bot for Minecraft Bedrock as a LeviLauncher native mod",
-   "fork": false,
-   "stars": 2,
-   "language": "C++",
-   "topics": []
   },
   {
    "name": "opencode-termux-setup",
@@ -375,6 +375,15 @@
    "fork": false,
    "stars": 1,
    "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Fingerprint-MistOS-Fix",
+   "url": "https://github.com/sang765/Fingerprint-MistOS-Fix",
+   "text": "KernelSU-Next module to disable fingerprint HOME emulation on Redmi 10C (fog) running MistOS",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
    "topics": []
   },
   {

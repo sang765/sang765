@@ -1,9 +1,9 @@
 {
- "key": "d5f842bf",
+ "key": "29f326bf",
  "stars": 64,
  "contributions": 1028,
  "repos": 44,
- "followers": 31,
+ "followers": 30,
  "languages": [
   [
    "Smali",
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,

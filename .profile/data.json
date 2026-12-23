@@ -1,5 +1,5 @@
 {
- "key": "19b9bcfe",
+ "key": "900bab9d",
  "stars": 65,
  "contributions": 1028,
  "repos": 44,
@@ -246,7 +246,7 @@
    "url": "https://github.com/sang765/LeviDroid-Modder",
    "text": "​A custom fork of LeviLauncher for Minecraft Bedrock Edition (MCBE) on Android, focused on experimental features and modifications.",
    "fork": true,
-   "stars": 16,
+   "stars": 17,
    "language": "Java",
    "topics": [
     "android",

@@ -1,5 +1,5 @@
 {
- "key": "887f777c",
+ "key": "cd1ff5c4",
  "stars": 65,
  "contributions": 1032,
  "repos": 44,
@@ -397,7 +397,7 @@
   {
    "name": "preloader-android",
    "url": "https://github.com/sang765/preloader-android",
-   "text": "",
+   "text": "Custom preloaded for https://github.com/sang765/LeviDroid-Modder",
    "fork": true,
    "stars": 0,
    "language": "C++",

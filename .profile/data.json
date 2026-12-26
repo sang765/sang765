@@ -1,5 +1,5 @@
 {
- "key": "adb975b8",
+ "key": "17cd2879",
  "stars": 65,
  "contributions": 1030,
  "repos": 44,
@@ -138,9 +138,13 @@
    {
     "c": 1,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {

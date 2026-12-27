@@ -1,8 +1,8 @@
 {
- "key": "f0231b0d",
+ "key": "89a5cdb6",
  "stars": 65,
- "contributions": 1039,
- "repos": 44,
+ "contributions": 1049,
+ "repos": 46,
  "followers": 30,
  "languages": [
   [
@@ -31,7 +31,7 @@
   ],
   [
    "Python",
-   305461
+   319394
   ]
  ],
  "days": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 7,
+    "c": 17,
     "day": 27,
     "today": true
    },
@@ -359,6 +359,24 @@
    "fork": false,
    "stars": 1,
    "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "AppBridge",
+   "url": "https://github.com/sang765/AppBridge",
+   "text": "Run Android apps in separate, resizable scrcpy windows on KDE Plasma/GNOME. AppBridge uses ADB; it does not need an emulator or root access.",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "helium-matugen-theme",
+   "url": "https://github.com/sang765/helium-matugen-theme",
+   "text": "Live Matugen (Material You) theming for Helium browser via Chromium's color engine",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
    "topics": []
   },
   {

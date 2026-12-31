@@ -1,8 +1,8 @@
 {
- "key": "685f5ba3",
+ "key": "1dcd5fa8",
  "stars": 65,
- "contributions": 1087,
- "repos": 47,
+ "contributions": 1111,
+ "repos": 48,
  "followers": 30,
  "languages": [
   [
@@ -15,7 +15,7 @@
   ],
   [
    "Kotlin",
-   8628296
+   8725391
   ],
   [
    "JavaScript",
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 30,
     "day": 31,
     "today": true
    },
@@ -375,6 +375,15 @@
    "fork": false,
    "stars": 1,
    "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "usanami-plugins",
+   "url": "https://github.com/sang765/usanami-plugins",
+   "text": "My plugin with custom parser for Usanami",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
    "topics": []
   },
   {

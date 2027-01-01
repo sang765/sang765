@@ -1,7 +1,7 @@
 {
- "key": "e65fec5e",
+ "key": "85934cf0",
  "stars": 65,
- "contributions": 1117,
+ "contributions": 1153,
  "repos": 48,
  "followers": 30,
  "languages": [
@@ -15,7 +15,7 @@
   ],
   [
    "Kotlin",
-   8727129
+   8876238
   ],
   [
    "JavaScript",
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 42,
     "day": 1,
     "today": true
    },
@@ -382,8 +382,8 @@
    "topics": []
   },
   {
-   "name": "usanami-plugins",
-   "url": "https://github.com/sang765/usanami-plugins",
+   "name": "video-repo",
+   "url": "https://github.com/sang765/video-repo",
    "text": "My plugin with custom parser for Usanami",
    "fork": false,
    "stars": 0,
